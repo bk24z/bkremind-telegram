@@ -1,7 +1,7 @@
 import os
 import asyncio
 import telegram
-from dotenv import load_dotenv, dotenv_values
+from dotenv import load_dotenv
 from telegram import Update
 
 
