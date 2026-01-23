@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bkremind-telegram"
+version = "0.0.1"
+dependencies = [
+    "python-telegram-bot",
+    "asyncio",
+    "python-dotenv"
+]
+
+# TODO: Add start command
+#[project.scripts]
+#start = ""
