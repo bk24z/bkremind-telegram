@@ -13,8 +13,8 @@ async def main():
         print(update)
         my_chat_id = update.message.from_user.id
         print(my_chat_id)
-        await bot.send_message(text='Hi!', chat_id=my_chat_id)
+        await bot.send_message(text="Hi!", chat_id=my_chat_id)
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     asyncio.run(main())
