@@ -1,10 +1,9 @@
-[build-system]
-requires = ["setuptools"]
-build-backend = "setuptools.build_meta"
-
 [project]
 name = "bkremind-telegram"
-version = "0.0.1"
+version = "0.1.0"
+description = "A Telegram bot for Raindrop.io: sends smart reminders to revisit links you've saved"
+readme = "README.md"
+requires-python = ">=3.14"
 dependencies = [
     "python-telegram-bot",
     "asyncio",
