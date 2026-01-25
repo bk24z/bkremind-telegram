@@ -6,9 +6,8 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "python-telegram-bot",
-    "asyncio",
     "python-dotenv",
-    "requests"
+    "requests",
 ]
 
 # TODO: Add start command
