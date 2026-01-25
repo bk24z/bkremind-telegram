@@ -69,7 +69,7 @@ async def unknown_command(update: Update, context: ContextTypes.DEFAULT_TYPE) ->
     )
 
 
-if __name__ == "__main__":
+def start() -> None:
     load_dotenv()
 
     application = ApplicationBuilder().token(os.getenv("TELEGRAM_BOT_TOKEN")).build()
@@ -85,3 +85,7 @@ if __name__ == "__main__":
     application.add_handler(unknown_handler)
 
     application.run_polling()
+
+
+if __name__ == "__main__":
+    start()
