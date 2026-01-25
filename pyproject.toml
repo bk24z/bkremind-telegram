@@ -8,6 +8,7 @@ dependencies = [
     "python-telegram-bot",
     "python-dotenv",
     "requests",
+    "tldextract>=5.3.1",
 ]
 
 # TODO: Add start command
