@@ -15,6 +15,5 @@ dependencies = [
 requires = ["uv_build>=0.9.26,<0.10.0"]
 build-backend = "uv_build"
 
-# TODO: Add start command
-#[project.scripts]
-#start = ""
+[project.scripts]
+start = "bkremind_telegram.bot:start"
